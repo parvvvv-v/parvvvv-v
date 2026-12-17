@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-I build real-world web and mobile applications with clean UI, fast performance and scalable backends. I like turning complex ideas into products people can actually use, and I enjoy pitching them too: I've presented software solutions to panels of industry experts at national-level hackathons.
+I build real-world web applications with clean UI, fast performance and scalable backends. I like turning complex ideas into products people can actually use, and I enjoy pitching them too: I've presented software solutions to panels of industry experts at national-level hackathons.
 
 - 🎓 Computer Science undergraduate at **JUET, Guna** (GPA 7.61)
 - 💼 Developer Intern at **Zankla Studio** and **Apex Planet Software**
